@@ -1,0 +1,59 @@
+{
+  "comparison": [
+    {
+      "label": "Email everyone",
+      "value": 216.30573248407606,
+      "low": 91.33757961783441,
+      "high": 323.312101910828
+    },
+    {
+      "label": "Response",
+      "value": 109.96178343949038,
+      "low": 17.97190747569561,
+      "high": 190.8976868923902
+    },
+    {
+      "label": "Transformed-outcome forest",
+      "value": 99.77070063694262,
+      "low": 28.298357358364065,
+      "high": 170.72410325175997
+    }
+  ],
+  "unit": "Estimated incremental USD per 1,000 eligible customers",
+  "chart_title": "Email policy value \u2022 randomized holdout",
+  "metrics": {
+    "customers": 64000,
+    "holdout": 14915,
+    "srm_p": 0.9036929575604196,
+    "conversion_lift": 0.008848946168635099,
+    "policy_value": 99.77070063694262,
+    "coverage": 0.9475
+  },
+  "details": {
+    "selected": "Transformed-outcome forest",
+    "conversion": {
+      "effect": 0.008848946168635099,
+      "low": 0.005823230582083949,
+      "high": 0.011874661755186249,
+      "p": 1.0125048099004546e-08
+    },
+    "simulation": {
+      "fixed_false_positive": 0.056666666666666664,
+      "naive_peeking": 0.15416666666666667,
+      "alpha_spending": 0.035,
+      "coverage": 0.9475,
+      "cuped_bias": 0.005286323545028921
+    },
+    "cuped": {
+      "effect": 1.0806601716765656,
+      "low": 0.6223878951178274,
+      "high": 1.5389324482353037,
+      "p": 3.8406913545133775e-06
+    },
+    "cuped_variance_reduction": 0.00017011313013715057,
+    "spend_per_visit_difference": 4.153321902752133,
+    "spend_per_visit_se": 1.4732546072051003,
+    "sample_size_per_arm": 38852
+  },
+  "source": "hillstrom"
+}
