@@ -85,11 +85,12 @@ with analyzer:
 with targeting:
     curves = pd.read_csv("reports/targeting_curves.csv")
     options = sorted(round(option * 100) for option in curves.fraction.unique())
-    percent = st.select_slider(
-        "Share of eligible customers contacted",
-        options=options,
+    percent = st.slider(
+        "Share of eligible customers contacted (%)",
+        min_value=min(options),
+        max_value=max(options),
+        step=options[1] - options[0],
         value=min(options, key=lambda option: abs(option - config["fraction"] * 100)),
-        format_func=lambda value: f"{value}%",
     )
     fraction = percent / 100
     st.dataframe(
