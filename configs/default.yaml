@@ -1,0 +1,8 @@
+source: hillstrom
+seed: 47
+test_fraction: 0.35
+fraction: 0.40
+conversion_margin: 38.0
+contact_cost: 0.12
+simulations: 1200
+criteo_sample: 250000

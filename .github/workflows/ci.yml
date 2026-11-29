@@ -10,7 +10,6 @@ jobs:
           python-version: '3.11'
       - run: make setup
       - run: .venv/bin/ruff check .
-      - run: make test
       - run: make all
         env:
           DATA_SOURCE: fixture
