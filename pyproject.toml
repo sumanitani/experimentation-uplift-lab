@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "experimentation-uplift-lab"
+version = "0.1.0"
+description = "Experimentation & Uplift Lab"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "numpy==1.26.4",
+  "pandas==2.2.2",
+  "scipy==1.13.0",
+  "scikit-learn==1.4.2",
+  "matplotlib==3.8.4",
+  "PyYAML==6.0.1",
+  "joblib==1.4.2",
+  "mlflow==2.21.3",
+  "streamlit==1.32.0",
+  "fastapi==0.115.12",
+  "uvicorn==0.34.0",
+  "httpx==0.27.2",
+  "pytest==7.4.0",
+  "nbformat==5.9.2",
+  "pyarrow==14.0.2",
+  "requests==2.32.3"
+]
+
+[project.optional-dependencies]
+dev = ["ruff==0.9.10"]
+benchmark = ["scikit-uplift==0.5.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.sql"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

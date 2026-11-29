@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.env
+.env.*
+!.env.example
+data/raw/
+data/processed/
+mlruns/
+artifacts/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.ipynb_checkpoints/
